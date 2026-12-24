@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Microbiology</string>
+    <string name="course_title">Medical Microbiology Lecture Series</string>
+    <string name="course_authors">Mr. Vianey &amp; Dr. Anisia</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_document">Slides</string>
+    <string name="nav_lab_guide">Lab Guide</string>
+    <string name="nav_questions">Quiz &amp; Q&amp;A</string>
+    <string name="open_pdf_reader">Open Full PDF</string>
+    <string name="search_hint">Search terms, microbes, drugs, specimens…</string>
+</resources>
