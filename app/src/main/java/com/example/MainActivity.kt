@@ -15,6 +15,7 @@ class MainActivity : ComponentActivity() {
         StartAppSDK.initParams(this, "211965828")
             .setReturnAdsEnabled(false)
             .init()
+                    StartAppSDK.setTestAdsEnabled(true)
         enableEdgeToEdge()
         setContent {
             MicrobiologyTheme {
