@@ -49,6 +49,7 @@ import com.example.ui.screens.OverviewScreen
 import com.example.ui.screens.PostulatesScreen
 import com.example.ui.screens.QuestionsScreen
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.ui.viewinterop.AndroidView
 import com.startapp.sdk.ads.banner.Banner
@@ -154,8 +155,9 @@ fun MicrobiologyApp(
                 },
                 bottomBar = {
             Column {
-                AndroidView(
-                    modifier = Modifier.fillMaxWidth(),
+                        AndroidView(
+            modifier = Modifier.fillMaxWidth().height(50.dp),
+                    
                     factory = { context -> Banner(context) }
                 )
                     if (!useNavigationRail) {
